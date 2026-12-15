@@ -9,7 +9,7 @@ description: "快手视频分析数据源（只读）：关键词搜视频、博
 description_zh: "快手视频分析数据源（只读）：关键词搜索视频与爆款选题、博主作品列表与粉丝画像、视频评论舆情，支持综合/最新/最多点赞/最多收藏排序与时间、时长筛选，全部以结构化 JSON 输出供 AI 直接分析。不登录、不发布、不点赞、不评论、不关注。按量单次最多 1 万条；包月搜索/作品/评论分别最多 30/50/60，超限返回 PLAN_LIMIT 可降 limit 或升级套餐。适用于爆款拆解、竞品监控、KOL 筛选、粉丝画像与评论情绪归类、选题挖掘。"
 description_en: "Read-only Kuaishou analytics data source: keyword video search with trending topic discovery, creator video lists and follower insights, and video comment sentiment mining. Supports relevance/latest/most-liked/most-collected sorting plus time-window and duration filters; all results are structured JSON ready for direct AI analysis. No login, publishing, liking, commenting, or following. Pay-per-use runs cap at 10,000 items; monthly plans cap search/videos/comments at 30/50/60, with PLAN_LIMIT returned on breach (lower --limit or upgrade). Ideal for hit-video teardowns, competitor monitoring, KOL selection, follower profiling, comment sentiment grouping, and topic mining."
 license: MIT
-version: 1.1.5
+version: 1.1.6
 author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
@@ -182,7 +182,7 @@ node "<SKILL_ROOT>/scripts/kuaishou/search-cli.js" --keyword "AI 教程" --sort 
   "message": "搜索任务完成",
   "timestamp": "2026/10/26 16:20:00",
   "request": { "command": "search", "keyword": "具身智能", "sort": 2, "time": 0, "duration": 0, "limit": 20 },
-  "metadata": { "skill_version": "1.1.5", "runtime_version": "22.22.2", "execution_time": 8421 },
+  "metadata": { "skill_version": "1.1.6", "runtime_version": "22.22.2", "execution_time": 8421 },
   "results": [{ "id": "3xabc", "caption": "..." }],
   "cost": 0.08
 }
